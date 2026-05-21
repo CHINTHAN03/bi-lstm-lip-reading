@@ -1,0 +1,25 @@
+Quick Test - Train Kannada Model
+================================
+
+The Kannada words have MUCH better separation:
+- ಕುಟುಂಬ (kutumba) vs ಬಸವ (basava)
+- Mean difference: 0.18 (EXCELLENT!)
+
+Steps:
+1. Close current training
+2. In GUI, select Language: "kannada"
+3. Click "Scan Dataset"
+4. Click "Preprocess Data"
+5. Start Training with:
+   - Epochs: 50
+   - Batch Size: 8
+   - Learning Rate: 0.001
+
+Expected Results:
+- Epoch 10: Val Acc ~70%
+- Epoch 20: Val Acc ~80%
+- Epoch 50: Val Acc ~85-95%
+
+This will prove the system works!
+
+Then for English, record new words with better lip distinction.

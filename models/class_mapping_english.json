@@ -1,0 +1,17 @@
+{
+  "label_to_idx": {
+    "english_bob": 0,
+    "english_family": 1
+  },
+  "idx_to_label": {
+    "0": "english_bob",
+    "1": "english_family"
+  },
+  "class_counts": {
+    "english_bob": 50,
+    "english_family": 50
+  },
+  "languages": [
+    "english"
+  ]
+}
